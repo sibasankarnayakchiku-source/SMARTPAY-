@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "253157170746",
+    "project_id": "smartpay-6b1ee",
+    "storage_bucket": "smartpay-6b1ee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:253157170746:android:72e80b07dd6dc668b79f03",
+        "android_client_info": {
+          "package_name": "com.example.smartpay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZRA0GnFxWo5NTpP7-t3rwZnSgrYLYXyM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
